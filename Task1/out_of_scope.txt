@@ -1,0 +1,12 @@
+wolt.atlassian.net
+press.wolt.com
+links.wolt.com
+https://wolt.typeform.com
+https://wolt.com/en/wolt-for-work-contact-request
+https://restaurant-api.wolt.com/v1/waw-api/corporate-leads
+https://merchant.wolt.com/app/partner-with-wolt
+https://merchant.wolt.com/api/merchant-onboarding/merchant-admin/inbound-merchant
+https://merchant-onboarding-service.wolt.com/merchant-admin/inbound-merchant
+gettest.wolt.com
+blog.wolt.com
+*.pipedrive.com
