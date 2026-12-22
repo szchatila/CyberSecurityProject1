@@ -1,0 +1,3 @@
+https://corporate.wolt.com [200] [Admin] [] [Amazon CloudFront,Amazon S3,Amazon Web Services,Express,Google Maps,HSTS,Mapbox GL JS,Node.js]
+https://temp-corporate.wolt.com [404] [] [Amazon CloudFront,Amazon Web Services]
+https://www.wolt.com [404] [] [Amazon CloudFront,Amazon Web Services]

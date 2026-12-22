@@ -1,0 +1,5 @@
+https://authentication.wolt.com [404] [404 Not Found] [] [Amazon CloudFront,Amazon Web Services]
+https://authentication-internalk.util.wolt.com [200] [404 Not Found] [nginx] [Nginx]
+https://cibounces-logins.util.wolt.com [200] [404 Not Found] [nginx] [Nginx]
+https://integrations-authentication-service.wolt.com [404] [] [Amazon CloudFront,Amazon Web Services]
+https://identity.wolt.com [200] [Doordash Login] [cloudflare] [Adobe Dynamic Media Classic,Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Very Good Security]
