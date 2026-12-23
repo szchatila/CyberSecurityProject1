@@ -1,0 +1,12 @@
+/api/(.+)$
+/api/`}${r.projectId}/envelope/?${a={sentry_version:
+/api/auth
+/api/disable-draft
+/api/enable-draft
+/api/feature-flags
+/api/:slug*
+/v1/brands/${e}`,search:e=>`/merchant-enterprise-service/public/v1/search?q=${e}`}},i={auth:
+/v1/developer_portal
+/v1/wauth2/access_token`,{method:
+/v1/wauth2/google?platform=employee-developer-portal
+/v1/wauth2/logout`,{method:
