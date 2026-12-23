@@ -1,0 +1,5 @@
+https://courier.wolt.com/_next/static/chunks/120-5ceb5240cf94d2d8.js
+https://converse-web-static.wolt.com/conveyer/app.js
+https://cdn.wolt.com/prod_martin_sitemap.xml
+https://cdn.wolt.com/lottie/assets/girl_shrugging_3-2.json
+https://cdn.wolt.com/lottie/emoji/smiley_web_speechless.json
